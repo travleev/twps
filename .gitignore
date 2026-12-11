@@ -1,5 +1,7 @@
 twps.egg-info/*
 
+__pycache__
+
 twps/*.pyc
 twps/version.py
 
